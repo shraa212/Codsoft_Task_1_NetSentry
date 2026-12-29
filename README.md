@@ -48,8 +48,8 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/netsentry-packet-analyzer.git
-cd netsentry-packet-analyzer
+git clone https://github.com/shraa212/Codsoft_Task_1_NetSentry.git
+cd Codsoft_Task_1_NetSentry
 ```
 
 ### 2. Set Up Virtual Environment (Recommended)

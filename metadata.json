@@ -1,0 +1,6 @@
+{
+  "name": "NetSentry — Network Packet Analyzer",
+  "description": "Professional Python & Scapy Cybersecurity Network Packet Analyzer for CODSOFT Task 1 with live capture, packet dissection, protocol filtering, and security threat inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
